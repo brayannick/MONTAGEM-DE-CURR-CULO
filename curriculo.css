@@ -1,0 +1,70 @@
+.container {
+  display: flex; /* Transforma o contêiner em um contêiner flex */
+  align-items: center; /* Alinha os itens verticalmente no centro */
+  gap: 10px; /* Adiciona um espaço entre a imagem e o texto */
+}
+
+h1{
+    text-align: center;
+}
+
+footer{
+    text-align: center;
+}
+
+#contact{
+    padding: 5px 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    border: solid 2px rgb(255, 255, 255);
+    margin-right: 500px;
+    margin-left: 500px;
+    margin-bottom: 20px;
+    margin-top: 0px;
+    box-shadow: 10px 10px rgba(0, 0, 0, 0.294);
+}
+
+body{
+    background-color: gray;
+    color: white;
+}
+
+.contorno{
+    border: 2px solid rgb(255, 255, 255);
+    box-shadow: 5px 5px rgba(0, 0, 0, 0.294);
+    margin-bottom: 20px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.black{
+    color: black;
+}
+
+.header{
+    border: solid 2px rgb(255, 255, 255);
+    box-shadow: 10px 10px rgba(0, 0, 0, 0.294);
+    margin-bottom: 0px;
+    margin-right: 10px;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+
+#firsth2{
+    text-align: center;
+}
+
+.bigsection{
+    display: flex;
+    align-items: center;
+}
+
+#secondh2{
+    margin-left: 20px;
+}
+
+#secondimg{
+    box-shadow: 10px 10px rgba(0, 0, 0, 0.294);
+}
